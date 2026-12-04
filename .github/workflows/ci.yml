@@ -8,10 +8,10 @@ jobs:
 
     steps:
       - name: Checkout repo
-        uses: actions/checkout@v3
+        uses: actions/checkout@v3.7.0
 
       - name: Set up node
-        uses: actions/setup-node@v3
+        uses: actions/setup-node@v3.9.1
 
       - name: Compile
         run: yarn && yarn build
@@ -21,10 +21,10 @@ jobs:
 
     steps:
       - name: Checkout repo
-        uses: actions/checkout@v3
+        uses: actions/checkout@v3.7.0
 
       - name: Set up node
-        uses: actions/setup-node@v3
+        uses: actions/setup-node@v3.9.1
 
       - name: Compile
         run: yarn && yarn test:unit    
@@ -37,9 +37,9 @@ jobs:
       id-token: write  # Required for OIDC
     steps:
       - name: Checkout repo
-        uses: actions/checkout@v3
+        uses: actions/checkout@v3.7.0
       - name: Set up node
-        uses: actions/setup-node@v3
+        uses: actions/setup-node@v3.9.1
       - name: Install dependencies
         run: yarn install
       - name: Build
