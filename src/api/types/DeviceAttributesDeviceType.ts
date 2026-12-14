@@ -3,6 +3,11 @@
 /** An enum identifier of the device type. */
 export const DeviceAttributesDeviceType = {
     Terminal: "TERMINAL",
+    Register: "REGISTER",
+    Ios: "IOS",
+    Android: "ANDROID",
     Handheld: "HANDHELD",
+    Kiosk: "KIOSK",
+    SoloStation: "SOLO_STATION",
 } as const;
 export type DeviceAttributesDeviceType = (typeof DeviceAttributesDeviceType)[keyof typeof DeviceAttributesDeviceType];
