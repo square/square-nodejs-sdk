@@ -7,8 +7,8 @@ import type * as serializers from "../index";
 export const DeviceAttributesDeviceType: core.serialization.Schema<
     serializers.DeviceAttributesDeviceType.Raw,
     Square.DeviceAttributesDeviceType
-> = core.serialization.enum_(["TERMINAL", "HANDHELD"]);
+> = core.serialization.enum_(["TERMINAL", "REGISTER", "IOS", "ANDROID", "HANDHELD", "KIOSK", "SOLO_STATION"]);
 
 export declare namespace DeviceAttributesDeviceType {
-    export type Raw = "TERMINAL" | "HANDHELD";
+    export type Raw = "TERMINAL" | "REGISTER" | "IOS" | "ANDROID" | "HANDHELD" | "KIOSK" | "SOLO_STATION";
 }
