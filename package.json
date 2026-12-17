@@ -1,6 +1,6 @@
 {
     "name": "square",
-    "version": "46.1.0",
+    "version": "47.0.0",
     "private": false,
     "repository": {
         "type": "git",
@@ -58,7 +58,6 @@
         "node": ">=18.0.0"
     },
     "sideEffects": false,
-    "description": "Use Square APIs to manage and run business including payment, customer, product, inventory, and employee management.",
     "author": {
         "name": "Square Developer Platform",
         "url": "https://developer.squareup.com",
@@ -68,6 +67,7 @@
         "url": "https://developer.squareup.com",
         "email": "developers@squareup.com"
     },
+    "description": "Use Square APIs to manage and run business including payment, customer, product, inventory, and employee management.",
     "exports": {
         ".": "./index.js",
         "./legacy": {

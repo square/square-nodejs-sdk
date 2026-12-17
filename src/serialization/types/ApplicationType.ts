@@ -5,8 +5,31 @@ import * as core from "../../core";
 import type * as serializers from "../index";
 
 export const ApplicationType: core.serialization.Schema<serializers.ApplicationType.Raw, Square.ApplicationType> =
-    core.serialization.stringLiteral("TERMINAL_API");
+    core.serialization.enum_([
+        "SQUARE_POS",
+        "RETAIL",
+        "RESTAURANT",
+        "INVOICES",
+        "APPOINTMENTS",
+        "KDS",
+        "TERMINAL_API",
+        "READER_SDK",
+        "FNB_KIOSK",
+        "KIOSK",
+        "SQUID_KIOSK",
+    ]);
 
 export declare namespace ApplicationType {
-    export type Raw = "TERMINAL_API";
+    export type Raw =
+        | "SQUARE_POS"
+        | "RETAIL"
+        | "RESTAURANT"
+        | "INVOICES"
+        | "APPOINTMENTS"
+        | "KDS"
+        | "TERMINAL_API"
+        | "READER_SDK"
+        | "FNB_KIOSK"
+        | "KIOSK"
+        | "SQUID_KIOSK";
 }

@@ -54,10 +54,10 @@
             }
         }
     },
-    "originGitCommit": "2e6eeaa128a1cfb820d04cb151d24c94e3c27c76",
+    "originGitCommit": "18aac491b15f9fde4f06158fcf18d5f1af4f28e4",
     "originGitCommitIsDirty": false,
     "invokedBy": "ci",
-    "requestedVersion": "46.1.0",
-    "ciProvider": "github",
-    "sdkVersion": "46.1.0"
+    "requestedVersion": "47.0.0",
+    "ciProvider": "buildkite",
+    "sdkVersion": "47.0.0"
 }
